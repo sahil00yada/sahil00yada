@@ -6,7 +6,6 @@
 
 <a href="https://linkedin.com/in/sahil00yadav"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=00ff9c" /></a>
 <a href="mailto:sahil0000mac@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=00ff9c" /></a>
-<img src="https://komarev.com/ghpvc/?username=sahil00yada&style=for-the-badge&color=0f3b2e&label=PROFILE+VIEWS" />
 
 </div>
 
@@ -76,17 +75,6 @@ Specialised agents (generation, execution, orchestration, API testing, reporting
 
 <p align="center">
 <code>Celery</code> · <code>Message queues</code> · <code>REST & microservices</code> · <code>WebSockets / SSE</code> · <code>RAG</code> · <code>pgvector</code> · <code>OpenTelemetry</code> · <code>Distributed tracing</code> · <code>Prompt engineering</code>
-</p>
-
-## 📊 Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sahil00yada&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c&text_color=c9d1d9&include_all_commits=true&count_private=true" />
-  <img height="165" src="https://streak-stats.demolab.com?user=sahil00yada&hide_border=true&background=0d1117&ring=00ff9c&fire=00ff9c&currStreakLabel=00ff9c&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" />
-</p>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=sahil00yada&bg_color=0d1117&color=c9d1d9&line=00ff9c&point=e6edf3&area=true&area_color=0f3b2e&hide_border=true" />
 </p>
 
 <div align="center">
