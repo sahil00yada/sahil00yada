@@ -32,7 +32,7 @@ class SahilYadav:
 <tr>
 <td width="50%" valign="top">
 
-### 🔎 [ObsAI](https://github.com/sahil00-dev/obs-ai)
+### 🔎 [ObsAI](https://github.com/sahil00yada/obs-ai)
 **AI root-cause analysis for production incidents.**
 A JIT-RAG pipeline gathers context *before* the LLM speaks: deploy correlation, anomaly co-occurrence, error spikes and **pgvector** similarity over past incidents and commit diffs. It ranks the commits most likely to have caused an incident and requires a cited piece of evidence for every claim in the diagnosis.
 
@@ -46,7 +46,7 @@ A JIT-RAG pipeline gathers context *before* the LLM speaks: deploy correlation, 
 </td>
 <td width="50%" valign="top">
 
-### 🤖 Agentic Testing Platform
+### 🤖 Agentic Testing Platform <sub>· built at TartanHQ</sub>
 **Record a user flow, get a Playwright test suite.**
 Specialised agents (generation, execution, orchestration, API testing, reporting, Jira) turn recorded browser flows into executable Playwright and JUnit tests, with live run progress streamed over **SSE**.
 
